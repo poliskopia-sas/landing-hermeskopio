@@ -57,7 +57,11 @@ Si creas un perfil de negocio, publicas su nombre, descripción, dirección, ciu
 
 **Si el negocio es de una persona natural,** varios de esos datos son datos personales tuyos: el nombre puede ser el tuyo, y **la dirección y la ubicación que publicas pueden ser las de tu casa.** Publícalas solo si estás de acuerdo con que cualquier usuario las vea.
 
-[[A.9: datos del responsable del negocio que se piden al crearlo, quién los ve (nadie en la app; se entregan a un consumidor o a una autoridad según la Ley 1480 de 2011) y para qué]]
+**Los datos del responsable del negocio.** Al crear un negocio te pedimos los datos de quien responde por él: tipo y número de documento (cédula de ciudadanía, cédula de extranjería, Permiso por Protección Temporal, pasaporte o NIT), nombre completo o razón social, una dirección de notificación y un teléfono. Si el negocio no está registrado como empresa, son tus datos personales. Los pedimos porque el Estatuto del Consumidor (Ley 1480 de 2011, artículo 53) obliga a una plataforma como Hermeskopio a identificar a cada negocio que ofrece algo en ella, para que un consumidor con un reclamo o una autoridad puedan ubicarlo.
+
+- **No se publican.** En la app solo los ves tú, como dueño del negocio. Tus delegados no los ven.
+- **Se los entregamos** a un consumidor que tenga un reclamo contra el negocio y nos lo pida, o a una autoridad que nos los solicite. Antes verificamos la solicitud, entregamos solo esos datos y te avisamos al correo de tu cuenta, salvo que una autoridad nos pida no hacerlo.
+- **Si transfieres el negocio,** tus datos de responsable se borran y el nuevo dueño registra los suyos. Mientras no lo haga, el negocio no se muestra en la app.
 
 También guardamos, por cada negocio, la fecha del último acceso de sus administradores. Un negocio sin actividad durante seis meses deja de mostrarse en las búsquedas hasta que alguno de ellos vuelva a abrir la app.
 
@@ -87,6 +91,7 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 - **Cualquier usuario con una cuenta:** la información de los negocios, sus vacantes y sus publicaciones; tu nombre de usuario en los comentarios que escribas en un negocio que tenga los comentarios activos.
 - **El dueño y los delegados de un negocio al que te postulas:** tu perfil completo, es decir, nombre, cédula, edad, género, teléfonos, correo de contacto, foto, escolaridad, estudios y experiencia laboral. Lo ven mientras la postulación exista y el negocio no esté bloqueado. **Solo pueden usar esos datos para el proceso de selección de esa vacante.**
 - **El dueño de un negocio del que eres delegado:** tu nombre, tu foto y el correo con el que inicias sesión.
+- **Un consumidor con un reclamo o una autoridad:** los datos del responsable de un negocio, como se explica en la sección 2.4.
 - **El dueño de un negocio en el que comentas:** tu comentario y tu nombre de usuario, aunque el negocio tenga los comentarios ocultos.
 - **Los administradores de Hermeskopio:** los reportes, los problemas y necesidades reportados y la información necesaria para moderar un negocio, incluido el correo de su dueño.
 - **Nadie más.** Los demás datos de tu perfil y de tu cuenta no los ve ningún otro usuario.
@@ -134,7 +139,8 @@ Plazos de respuesta:
 ## 7. Cuánto tiempo conservamos tus datos
 
 - **Mientras tu cuenta exista,** conservamos los datos necesarios para prestarte el servicio.
-- **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios, tus publicaciones, tus postulaciones, tus comentarios y tus fotos.
+- **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios (con los datos de su responsable), tus publicaciones, tus postulaciones, tus comentarios y tus fotos.
+- **Los datos del responsable de un negocio** se borran al eliminar el negocio o al transferirlo a otro dueño.
 - **Copias de seguridad:** hacemos copias cifradas de la base de datos. Lo que borras sigue en ellas hasta que vencen: las diarias duran 5 días y la mensual, un mes. Pasado ese tiempo, tus datos ya no existen en ninguna parte bajo nuestro control.
 - **Registro de la eliminación:** para poder demostrar que atendimos tu solicitud, guardamos la fecha de la eliminación y una huella cifrada de tu correo, que no permite leerlo. [[A.10: plazo del registro de supresiones]]
 - **Órdenes de autoridad:** si una autoridad nos ordena conservar o entregar tus datos, los conservamos el tiempo que dure el proceso, aunque hayas eliminado la cuenta.
