@@ -22,6 +22,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # Sin paso de build: el sitio es HTML/CSS/JS plano, se publica site/ tal cual.
+      # Las páginas legales se generan a mano desde legal/ con
+      # scripts/generar_legal.py; esto solo comprueba que nadie editó el HTML
+      # sin la fuente o la fuente sin regenerar el HTML.
+      - name: Comprobar que las páginas legales coinciden con legal/
+        run: python3 scripts/generar_legal.py --comprobar
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

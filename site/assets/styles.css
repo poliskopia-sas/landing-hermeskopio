@@ -258,6 +258,44 @@ img {
   margin-bottom: 6px;
 }
 
+/* Legal pages generated from legal/*.md (scripts/generar_legal.py). */
+.doc h3 {
+  margin: 24px 0 6px;
+  font-size: 1.0625rem;
+}
+
+.doc hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 28px 0;
+}
+
+.doc code {
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+  font-size: 0.9375rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.doc th,
+.doc td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.doc th {
+  font-weight: 600;
+}
+
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);

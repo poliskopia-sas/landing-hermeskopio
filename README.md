@@ -21,8 +21,40 @@ site/                      # lo único que se publica
 ├── robots.txt             # excluye /recuperar/, /post/, /negocio/ (y sus -stg) y apunta al sitemap
 ├── sitemap.xml            # las 4 páginas indexables — añadir aquí cualquier página nueva
 └── assets/                # styles.css, recuperar.js, icono.png, logo.png, og.png (imagen al compartir)
+legal/                     # fuente de los textos legales, en Markdown (ver «Textos legales»)
+scripts/generar_legal.py   # genera site/privacidad/ y site/terminos/ desde legal/
 .github/workflows/deploy.yml
 ```
+
+## Textos legales
+
+`legal/` es la fuente de la política de privacidad, los términos y el texto de
+la autorización que se acepta al registrarse en la app, uno por versión:
+`privacidad-v1.md`, `terminos-v1.md`, `autorizacion-v1.md`. Los escribe la
+tarea A.5 del plan de mitigación, en el repo de gobernanza.
+
+- **Una versión publicada no se edita.** Un cambio es un archivo nuevo
+  (`privacidad-v2.md`), y la app pide aceptar la nueva versión (A.7).
+- **El HTML se genera, no se escribe a mano:**
+
+  ```bash
+  python3 scripts/generar_legal.py                      # escribe site/privacidad/, site/terminos/ y sus /vN/
+  python3 scripts/generar_legal.py --vista-previa /tmp/legal   # para revisar un borrador
+  ```
+
+  La versión más alta queda en `/privacidad/` y cada versión en
+  `/privacidad/vN/`, que nunca cambia. El despliegue corre
+  `--comprobar` y falla si `site/` no coincide con `legal/`.
+- **Los espacios `[[...]]` frenan la publicación.** Mientras un texto tenga
+  alguno (el NIT, la dirección y la fecha de vigencia de la SAS, los plazos
+  de A.10, las condiciones del plan premium), el script no escribe en
+  `site/` y la landing sigue mostrando los borradores anteriores. Se llenan
+  en la tarea D.5, y ese día hay que releer cada texto contra lo que hace la
+  app: describen funciones de la fase A (eliminar la cuenta, los datos del
+  responsable del negocio, el aviso antes de un bloqueo) que tienen que
+  existir cuando se publiquen.
+- `autorizacion-v1.md` no se publica como página: lo muestra la app al
+  registrarse (A.7).
 
 `assets/icono.png` y `assets/logo.png` son copias de `assets/icons/app_icon.png`
 y `assets/images/splash_logo.png` del repo de la app.
@@ -55,10 +87,9 @@ documentación de GitHub Pages al configurarlo.
 
 ## Pendientes
 
-- **Páginas legales**: `privacidad/`, `terminos/` y `eliminar-cuenta/` son
-  borradores; hacerlos revisar por un abogado. El NIT que figura en
-  `privacidad/` (`0000000000`) es provisional: reemplazarlo por el NIT real
-  de Poliskopia S.A.S.
+- **Páginas legales**: `privacidad/` y `terminos/` siguen siendo los
+  borradores de octubre de 2026 hasta que se publique la versión 1 desde
+  `legal/` (ver «Textos legales»). `eliminar-cuenta/` se reescribe en A.8.
 - **Botones de descarga**: hoy dicen "Próximamente". Cuando la app esté
   publicada, convertir cada `<li class="store">` de `index.html` en un enlace
   a la tienda.
