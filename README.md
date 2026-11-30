@@ -12,7 +12,7 @@ site/                      # lo único que se publica
 ├── index.html             # página principal
 ├── privacidad/            # política de privacidad (borrador)
 ├── terminos/              # términos y condiciones (borrador)
-├── eliminar-cuenta/       # instrucciones de borrado de cuenta (borrador)
+├── eliminar-cuenta/       # cómo eliminar la cuenta y formulario web (A.8); confirmar/ es la página del enlace del correo
 ├── recuperar/             # puente del link de recuperación de contraseña
 ├── post/, post-stg/       # destino de los enlaces "Compartir" de un post (prod / staging)
 ├── negocio/, negocio-stg/ # destino de los enlaces "Compartir" de un negocio (prod / staging)
@@ -109,6 +109,27 @@ documentación de GitHub Pages al configurarlo.
   validar además la página principal en la "Prueba de resultados
   enriquecidos" de Google, porque los datos estructurados (JSON-LD) no se han
   pasado por ninguna herramienta de validación de Google.
+
+## Eliminar la cuenta (`/eliminar-cuenta/`)
+
+Explica cómo eliminar la cuenta desde la app y aloja el formulario para quien
+ya no puede entrar (A.8.6 del plan de mitigación; R61 en la app):
+
+1. `/eliminar-cuenta/` pide el correo y llama a la Edge Function
+   `request-account-deletion`, que responde siempre lo mismo, exista o no la
+   cuenta, y solo si existe envía un enlace de un solo uso que vence en una
+   hora.
+2. El enlace lleva a `/eliminar-cuenta/confirmar/?token=…` (`&env=stg` en
+   staging). La página revisa el enlace, muestra los negocios que se
+   borrarían y, tras un clic, llama a `confirm-account-deletion`, que ejecuta
+   la misma rutina que el botón de la app.
+
+Las dos páginas usan `assets/eliminar-cuenta.js` y siguen las mismas reglas
+de seguridad de `/recuperar/` (abajo): hosts de Supabase fijos en `ENVS`,
+nada de la URL o de la respuesta escrito como HTML, la eliminación solo tras
+un clic y nada dentro de un iframe ajeno. Su Content-Security-Policy agrega
+`connect-src` a los dos proyectos de Supabase, y nada más. `confirmar/` no
+se indexa (`robots.txt` y `noindex`).
 
 ## Página de recuperación (`/recuperar/`)
 

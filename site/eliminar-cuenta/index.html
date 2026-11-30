@@ -5,14 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://vvcbnrfudvdradakxdtr.supabase.co https://hqbbhsqyvvdgzfgfqfes.supabase.co; base-uri 'none'; form-action 'none'"
     />
     <meta name="referrer" content="no-referrer" />
     <title>Eliminar mi cuenta — Hermeskopio</title>
-    <meta
-      name="description"
-      content="Cómo solicitar la eliminación de tu cuenta de Hermeskopio y de tus datos."
-    />
+    <meta name="description" content="Cómo eliminar tu cuenta de Hermeskopio y tus datos, desde la app o desde esta página." />
     <meta name="theme-color" content="#6366f1" />
     <link rel="icon" type="image/png" href="/assets/icono.png" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -22,13 +19,14 @@
     <meta property="og:locale" content="es_CO" />
     <meta property="og:url" content="https://hermeskopio.com/eliminar-cuenta/" />
     <meta property="og:title" content="Eliminar mi cuenta — Hermeskopio" />
-    <meta property="og:description" content="Cómo solicitar la eliminación de tu cuenta de Hermeskopio y de tus datos." />
+    <meta property="og:description" content="Cómo eliminar tu cuenta de Hermeskopio y tus datos, desde la app o desde esta página." />
     <meta property="og:image" content="https://hermeskopio.com/assets/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Logo de Hermeskopio" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="/assets/eliminar-cuenta.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -44,72 +42,82 @@
       </div>
     </header>
 
-    <!--
-      BORRADOR: los plazos y la lista de datos que se eliminan/conservan deben
-      coincidir con el proceso real de borrado antes de publicarse.
-    -->
     <main class="doc">
       <div class="wrap narrow">
         <h1>Eliminar mi cuenta</h1>
-        <p class="updated">Última actualización: 6 de octubre de 2026</p>
+        <p class="updated">Puedes eliminar tu cuenta y tus datos cuando quieras.</p>
 
+        <h2>Desde la app</h2>
         <p>
-          Puedes pedir en cualquier momento que eliminemos tu cuenta de
-          Hermeskopio y los datos asociados a ella.
+          Es la forma más rápida. En la app, entra a tu perfil
+          (icono de persona → «Perfil Persona»), baja hasta
+          <strong>«Zona de peligro»</strong> y toca
+          <strong>«Eliminar mi cuenta»</strong>. La cuenta se elimina en ese
+          momento.
         </p>
 
-        <h2>Cómo solicitarlo</h2>
-        <ol>
-          <li>
-            Escribe a
-            <a
-              href="mailto:poliskopia@gmail.com?subject=Eliminar%20mi%20cuenta%20de%20Hermeskopio"
-              >poliskopia@gmail.com</a
-            >
-            desde el mismo correo con el que te registraste en la app.
-          </li>
-          <li>Usa el asunto «Eliminar mi cuenta de Hermeskopio».</li>
-          <li>
-            Te responderemos para confirmar la solicitud y eliminaremos la
-            cuenta en un máximo de quince (15) días hábiles.
-          </li>
-        </ol>
+        <h2>Si ya no tienes la app o no puedes entrar</h2>
+        <p>
+          Escribe el correo de tu cuenta. Si existe, te enviaremos un enlace
+          para confirmar la eliminación. El enlace vence en una hora.
+        </p>
+        <div class="panel form-eliminar">
+          <div id="form-pedido">
+            <label for="correo">Correo de tu cuenta</label>
+            <input id="correo" type="email" autocomplete="email" maxlength="320" inputmode="email" />
+            <p class="error" id="pedido-error" hidden></p>
+            <button class="button" id="pedir" type="button">Enviar enlace</button>
+          </div>
+          <div id="pedido-ok" hidden>
+            <p>
+              Si ese correo tiene una cuenta en Hermeskopio, te enviamos un
+              enlace para confirmar la eliminación. Revisa también la carpeta
+              de spam. El enlace vence en una hora.
+            </p>
+          </div>
+          <noscript>
+            <p class="error">Necesitas activar JavaScript para usar este formulario.</p>
+          </noscript>
+        </div>
 
         <h2>Qué se elimina</h2>
         <ul>
           <li>Tu cuenta y tus datos de acceso.</li>
+          <li>Tu perfil: nombre, nombre de usuario, cédula, teléfonos, correo de contacto, fecha de nacimiento, género, estudios, experiencia laboral y foto.</li>
+          <li>Tus comentarios y calificaciones, tus negocios guardados y tus postulaciones a vacantes.</li>
           <li>
-            Tu perfil: nombre, nombre de usuario, cédula, teléfonos, fecha de
-            nacimiento, género, estudios, experiencia laboral y foto.
-          </li>
-          <li>
-            Tus comentarios y calificaciones, negocios guardados, «me gusta» y
-            postulaciones a vacantes.
-          </li>
-          <li>
-            Los negocios de los que seas dueño, junto con sus fotos, productos,
-            vacantes y publicaciones. Si prefieres transferir un negocio a otra
-            persona antes de eliminar tu cuenta, indícalo en el correo.
+            Los negocios de los que eres dueño, con sus fotos, productos,
+            vacantes y publicaciones. Si quieres que un negocio siga en
+            Hermeskopio, antes de eliminar tu cuenta transfiérelo a uno de sus
+            delegados desde la pantalla «Delegados» del negocio, en la app.
           </li>
         </ul>
 
-        <h2>Qué podemos conservar</h2>
-        <p>
-          Podemos conservar por el tiempo que exija la ley la información
-          necesaria para cumplir obligaciones legales o atender reclamaciones,
-          por ejemplo el registro de reportes y de acciones de moderación.
-        </p>
+        <h2>Qué conservamos</h2>
+        <ul>
+          <li>
+            La fecha de la eliminación y una huella cifrada de tu correo, que
+            no permite leerlo, para poder demostrar que atendimos tu
+            solicitud.
+          </li>
+          <li>
+            Tus datos siguen en nuestras copias de seguridad cifradas hasta
+            que vencen, en un máximo de un mes. Pasado ese tiempo ya no
+            existen en ninguna parte bajo nuestro control.
+          </li>
+          <li>
+            Si una autoridad nos ordena conservar tus datos, los conservamos
+            el tiempo que dure el proceso.
+          </li>
+        </ul>
 
         <h2>Eliminar solo algunos datos</h2>
         <p>
-          Si no quieres eliminar la cuenta completa, puedes editar o borrar
-          parte de tu información desde la app, o pedirnos por correo que
-          eliminemos datos concretos.
-        </p>
-
-        <p>
-          Más información en nuestra
-          <a href="/privacidad/">Política de privacidad</a>.
+          Si no quieres eliminar toda la cuenta, puedes corregir o borrar tus
+          datos desde la app, o escribirnos a
+          <a href="mailto:poliskopia@gmail.com">poliskopia@gmail.com</a>
+          diciendo cuáles. Más información en la
+          <a href="/privacidad/">Política de tratamiento de datos</a>.
         </p>
       </div>
     </main>
