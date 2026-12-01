@@ -142,9 +142,17 @@ Plazos de respuesta:
 - **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios (con los datos de su responsable), tus publicaciones, tus postulaciones, tus comentarios y tus fotos.
 - **Los datos del responsable de un negocio** se borran al eliminar el negocio o al transferirlo a otro dueño.
 - **Copias de seguridad:** hacemos copias cifradas de la base de datos. Lo que borras sigue en ellas hasta que vencen: las diarias duran 5 días y la mensual, un mes. Pasado ese tiempo, tus datos ya no existen en ninguna parte bajo nuestro control.
-- **Registro de la eliminación:** para poder demostrar que atendimos tu solicitud, guardamos la fecha de la eliminación y una huella cifrada de tu correo, que no permite leerlo. [[A.10: plazo del registro de supresiones]]
+- **Registro de la eliminación:** para poder demostrar que atendimos tu solicitud, guardamos la fecha de la eliminación y una huella cifrada de tu correo, que no permite leerlo. Lo conservamos 3 años, el tiempo que tiene la Superintendencia de Industria y Comercio para revisar cómo atendimos tu solicitud, y después lo borramos.
 - **Órdenes de autoridad:** si una autoridad nos ordena conservar o entregar tus datos, los conservamos el tiempo que dure el proceso, aunque hayas eliminado la cuenta.
-- **Plazos por tipo de dato:** [[A.10: plazos de conservación aprobados para los datos de uso, los reportes, las estadísticas y los demás tipos]]
+- **Plazos por tipo de dato:**
+  - **Tu perfil, tus negocios, tus postulaciones, tus comentarios, tus negocios guardados y los problemas o necesidades que nos reportas:** mientras tu cuenta exista. No los borramos por inactividad: tú decides cuándo eliminarlos, o eliminar la cuenta. Un negocio sin actividad durante seis meses deja de mostrarse, pero no se borra.
+  - **Los datos del responsable de un negocio:** mientras el negocio exista y no cambie de dueño. Después, solo quedan en las copias de seguridad hasta que vencen.
+  - **Los reportes que envías sobre un negocio:** hasta 2 años después de que los resolvemos.
+  - **El registro de tus acciones para los límites diarios:** 2 días.
+  - **El identificador de tu teléfono para las notificaciones:** se borra al cerrar sesión, o a los 270 días si la app deja de usarlo.
+  - **Los pedidos de eliminación de la cuenta desde nuestra página web:** 30 días.
+  - **Estadísticas de uso (Google Analytics):** 2 meses.
+  - **Reportes de fallos (Firebase Crashlytics):** 90 días.
 
 Los proveedores de la sección 4 pueden conservar sus propios registros técnicos según sus políticas.
 
