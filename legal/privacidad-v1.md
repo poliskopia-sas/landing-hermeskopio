@@ -46,7 +46,8 @@ La persona encargada de atender las consultas y los reclamos sobre datos persona
 - Las vacantes a las que te postulas y la fecha de cada postulación.
 - Los negocios que guardas.
 - Tus comentarios y calificaciones de negocios.
-- Los reportes que envías sobre un negocio, y los problemas o necesidades que nos reportas.
+- Los reportes que envías sobre un negocio, una vacante, un comentario o un post, y los problemas o necesidades que nos reportas.
+- Las decisiones de moderación sobre tu cuenta o tu contenido, con su motivo y su fecha: el retiro de un comentario, una vacante o un post, el aviso o el bloqueo de un negocio que administras y la suspensión de tu cuenta.
 - Si tienes un plan premium, sus fechas de inicio y de vencimiento.
 - Tu papel en cada negocio: dueño o delegado.
 - El registro de algunas acciones, como buscar, comentar o reportar, con su fecha. Sirve para aplicar los límites diarios que frenan el uso automatizado.
@@ -77,7 +78,7 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 - **Estadísticas de uso:** Google Analytics para Firebase recibe un identificador de la instalación de la app, el modelo y el sistema de tu teléfono, la ciudad aproximada según tu dirección IP y las pantallas que visitas. Sirve para saber cómo se usa la app y en qué ciudades. **No recoge el identificador de publicidad de tu teléfono ni el identificador del dispositivo, y no se usa para publicidad.**
 - **Reportes de fallos:** Firebase Crashlytics recibe, cuando la app falla, el detalle técnico del error, el estado del teléfono en ese momento y el identificador de la instalación.
 - **Verificación de que eres una persona:** al registrarte, iniciar sesión con contraseña o recuperar la contraseña, Cloudflare Turnstile recibe la dirección IP y datos técnicos del navegador interno de la app para comprobar que no eres un programa automatizado. A nosotros solo nos entrega un código de un solo uso.
-- **Correos:** cuando te enviamos un correo (confirmación de la cuenta, recuperación de la contraseña, aviso de bloqueo o de inactividad de tu negocio), el servicio Resend recibe tu correo y el contenido del mensaje.
+- **Correos:** cuando te enviamos un correo (confirmación de la cuenta, recuperación de la contraseña, inactividad de tu negocio o una decisión de moderación: el retiro de un contenido, el aviso o el bloqueo de un negocio, la suspensión de tu cuenta), el servicio Resend recibe tu correo y el contenido del mensaje.
 
 ### 2.7 Lo que no hacemos con tus datos
 
@@ -93,7 +94,7 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 - **El dueño de un negocio del que eres delegado:** tu nombre, tu foto y el correo con el que inicias sesión.
 - **Un consumidor con un reclamo o una autoridad:** los datos del responsable de un negocio, como se explica en la sección 2.4.
 - **El dueño de un negocio en el que comentas:** tu comentario y tu nombre de usuario, aunque el negocio tenga los comentarios ocultos.
-- **Los administradores de Hermeskopio:** los reportes, los problemas y necesidades reportados y la información necesaria para moderar un negocio, incluido el correo de su dueño.
+- **Los administradores de Hermeskopio:** los reportes, los problemas y necesidades reportados, el contenido reportado (también el retirado) y la información necesaria para moderar un negocio o una cuenta, incluido el correo del dueño y el correo con el que inicia sesión una cuenta.
 - **Nadie más.** Los demás datos de tu perfil y de tu cuenta no los ve ningún otro usuario.
 
 ## 4. Proveedores que tratan datos por nuestra cuenta
@@ -147,7 +148,9 @@ Plazos de respuesta:
 - **Plazos por tipo de dato:**
   - **Tu perfil, tus negocios, tus postulaciones, tus comentarios, tus negocios guardados y los problemas o necesidades que nos reportas:** mientras tu cuenta exista. No los borramos por inactividad: tú decides cuándo eliminarlos, o eliminar la cuenta. Un negocio sin actividad durante seis meses deja de mostrarse, pero no se borra.
   - **Los datos del responsable de un negocio:** mientras el negocio exista y no cambie de dueño. Después, solo quedan en las copias de seguridad hasta que vencen.
-  - **Los reportes que envías sobre un negocio:** hasta 2 años después de que los resolvemos.
+  - **Los reportes que envías:** hasta 2 años después de que los resolvemos.
+  - **Un comentario, una vacante o un post retirados por moderación:** 2 años desde que se retiran, salvo que antes elimines tu cuenta o el negocio.
+  - **Los registros de moderación** (retiros, avisos antes de un bloqueo y suspensiones): 2 años desde que se cierran. Una suspensión vigente se conserva mientras dure.
   - **El registro de tus acciones para los límites diarios:** 2 días.
   - **El identificador de tu teléfono para las notificaciones:** se borra al cerrar sesión, o a los 270 días si la app deja de usarlo.
   - **Los pedidos de eliminación de la cuenta desde nuestra página web:** 30 días.

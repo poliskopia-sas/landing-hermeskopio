@@ -1,6 +1,6 @@
 ---
 titulo: Términos y condiciones
-descripcion: Las reglas para usar Hermeskopio, publicar negocios, vacantes y comentarios, y lo que pasa si se incumplen.
+descripcion: Las reglas para usar Hermeskopio, publicar negocios, vacantes y comentarios, lo que pasa si se incumplen y cómo pedir que se retire un contenido.
 version: 1
 vigente_desde: "[[FECHA DE VIGENCIA]]"
 ---
@@ -38,7 +38,7 @@ No está permitido publicar contenido que:
 
 ### Fotos en las que aparecen personas
 
-Si publicas fotos de tu negocio o publicaciones en las que aparecen personas, **eres responsable de contar con su autorización.** Si alguien aparece en una foto sin haberlo autorizado, puede pedirnos que la retiremos escribiendo a poliskopia@gmail.com, y la retiraremos.
+Si publicas fotos de tu negocio o publicaciones en las que aparecen personas, **eres responsable de contar con su autorización.** Si alguien aparece en una foto sin haberlo autorizado, puede pedirnos que la retiremos, como se explica en la sección 8, y la retiraremos.
 
 ## 4. Negocios
 
@@ -59,6 +59,7 @@ Si publicas fotos de tu negocio o publicaciones en las que aparecen personas, **
 - Deben contar una experiencia real con el negocio.
 - No puedes calificar un negocio que administras.
 - El dueño de un negocio puede ocultar los comentarios, pero no borrar los de otros. Cada persona puede borrar el suyo.
+- Si un comentario sobre tu negocio es falso u ofensivo, puedes reportarlo (sección 8).
 
 ## 7. Uso prohibido
 
@@ -69,11 +70,29 @@ Además de lo anterior, no está permitido:
 - crear cuentas en masa o con datos falsos;
 - usar la app para acosar, engañar o enviar publicidad no pedida a otros usuarios.
 
-## 8. Reportes, bloqueos y cómo pedir una revisión
+## 8. Reportes, retiro de contenido, bloqueos y cómo pedir una revisión
 
-Cualquier usuario puede reportar un negocio, una vacante o un comentario que incumpla estos términos. Revisamos cada reporte.
+### Reportar
 
-Podemos **bloquear un negocio** o **suspender una cuenta** cuando:
+Cualquier usuario con una cuenta de más de un mes puede reportar un negocio, una vacante, un comentario o un post que incumpla estos términos, una sola vez cada uno. El dueño de un negocio también puede reportar los comentarios que recibe. Revisamos cada reporte, y no le decimos a nadie quién reportó.
+
+### Pedir que retiremos un contenido
+
+Aunque no tengas una cuenta, puedes pedirnos que retiremos algo publicado en la app que te afecta: una foto o un dato tuyo publicado sin tu autorización, un comentario que te difama, o una foto o un texto que infringe tus derechos de autor o de marca. Escribe a poliskopia@gmail.com con:
+
+- tu nombre y cómo contactarte;
+- qué contenido es y en qué negocio está (si puedes, una captura de pantalla);
+- por qué te afecta y, si actúas en nombre de otra persona o empresa, en calidad de qué.
+
+Te responderemos en un máximo de 15 días hábiles. Si se trata de una opinión sobre ti o tu negocio, te pediremos primero que intentes resolverlo con quien la publicó.
+
+### Qué hacemos cuando algo incumple estos términos
+
+- **Retirar un contenido.** Una vacante, un comentario o un post que incumple estos términos deja de verse en la app, también para su autor. No lo borramos: lo guardamos oculto 2 años como evidencia, y si la revisión le da la razón al autor lo volvemos a publicar. Mientras un comentario tuyo esté retirado, no puedes publicar otro sobre ese negocio.
+- **Bloquear un negocio.** Un negocio bloqueado deja de verse en la app, y su dueño y sus delegados tampoco pueden verlo hasta que se desbloquee. Antes de bloquearlo le enviamos un aviso con el motivo y le damos **5 días hábiles** para corregirlo o respondernos, salvo en casos graves: contenido ilegal, riesgo para otras personas, fraude o una orden de autoridad.
+- **Suspender una cuenta.** Mientras dure la suspensión no puedes crear ni editar negocios, vacantes, posts o productos, comentar, reportar ni postularte a vacantes. Sí puedes seguir usando la app para consultar, corregir tus datos y eliminar tu cuenta.
+
+Lo hacemos cuando:
 
 - se publique contenido prohibido por estos términos;
 - los datos registrados del responsable del negocio sean falsos;
@@ -82,9 +101,11 @@ Podemos **bloquear un negocio** o **suspender una cuenta** cuando:
 - se haga un uso prohibido de la app (sección 7);
 - lo ordene una autoridad.
 
-Antes de bloquear un negocio te avisaremos y te daremos la oportunidad de corregir, salvo en casos graves: contenido ilegal, riesgo para otras personas, fraude o una orden de autoridad. Un negocio bloqueado deja de verse en la app, y su dueño y sus delegados tampoco pueden verlo hasta que se desbloquee.
+Cada vez te avisamos por correo y en la app, con el motivo.
 
-Si no estás de acuerdo con un bloqueo, responde al correo con el que te avisamos, o escribe a poliskopia@gmail.com, explicando por qué. Revisaremos el caso y te responderemos en un máximo de 15 días hábiles.
+### Pedir una revisión
+
+Si no estás de acuerdo con un retiro, un aviso, un bloqueo o una suspensión, responde al correo con el que te avisamos, o escribe a poliskopia@gmail.com, explicando por qué. Revisaremos el caso y te responderemos en un máximo de 15 días hábiles.
 
 ## 9. Planes de pago
 
