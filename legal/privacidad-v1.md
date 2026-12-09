@@ -109,7 +109,7 @@ Para prestar el servicio usamos los siguientes proveedores. Tratan los datos sol
 | Mapbox | Dibujar el mapa | Estados Unidos |
 | OpenStreetMap Foundation (Nominatim) | Convertir un punto del mapa en una dirección | Reino Unido o Unión Europea |
 | Resend | Envío de correos | Estados Unidos |
-| Cloudflare | Verificar que eres una persona y no un programa automatizado | Estados Unidos |
+| Cloudflare | Verificar que eres una persona y no un programa automatizado, y guardar las copias de seguridad cifradas de la base de datos | Estados Unidos |
 
 También entregamos datos a una autoridad cuando una ley o una orden de autoridad competente nos lo exige.
 
@@ -142,7 +142,7 @@ Plazos de respuesta:
 - **Mientras tu cuenta exista,** conservamos los datos necesarios para prestarte el servicio.
 - **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios (con los datos de su responsable), tus publicaciones, tus postulaciones, tus comentarios y tus fotos.
 - **Los datos del responsable de un negocio** se borran al eliminar el negocio o al transferirlo a otro dueño.
-- **Copias de seguridad:** hacemos copias cifradas de la base de datos. Lo que borras sigue en ellas hasta que vencen: las diarias duran 5 días y la mensual, un mes. Pasado ese tiempo, tus datos ya no existen en ninguna parte bajo nuestro control.
+- **Copias de seguridad:** hacemos copias cifradas de la base de datos, que guardamos en Cloudflare y que solo podemos abrir nosotros. Lo que borras sigue en ellas hasta que vencen: las diarias duran 5 días y la mensual, un mes. Pasado ese tiempo, tus datos ya no existen en ninguna parte bajo nuestro control.
 - **Registro de la eliminación:** para poder demostrar que atendimos tu solicitud, guardamos la fecha de la eliminación y una huella cifrada de tu correo, que no permite leerlo. Lo conservamos 3 años, el tiempo que tiene la Superintendencia de Industria y Comercio para revisar cómo atendimos tu solicitud, y después lo borramos.
 - **Órdenes de autoridad:** si una autoridad nos ordena conservar o entregar tus datos, los conservamos el tiempo que dure el proceso, aunque hayas eliminado la cuenta.
 - **Plazos por tipo de dato:**
