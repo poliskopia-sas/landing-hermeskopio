@@ -195,6 +195,7 @@ PLANTILLA = """<!doctype html>
           <li><a href="/privacidad/">Política de privacidad</a></li>
           <li><a href="/terminos/">Términos y condiciones</a></li>
           <li><a href="/eliminar-cuenta/">Eliminar mi cuenta</a></li>
+          <li><a href="/seguridad/">Reportar una vulnerabilidad</a></li>
         </ul>
       </div>
     </footer>

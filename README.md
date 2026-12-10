@@ -13,13 +13,15 @@ site/                      # lo único que se publica
 ├── privacidad/            # política de privacidad (borrador)
 ├── terminos/              # términos y condiciones (borrador)
 ├── eliminar-cuenta/       # cómo eliminar la cuenta y formulario web (A.8); confirmar/ es la página del enlace del correo
+├── seguridad/             # política de reporte de vulnerabilidades (A.13.3): seguridad@hermeskopio.com, sin recompensas
 ├── recuperar/             # puente del link de recuperación de contraseña
 ├── post/, post-stg/       # destino de los enlaces "Compartir" de un post (prod / staging)
 ├── negocio/, negocio-stg/ # destino de los enlaces "Compartir" de un negocio (prod / staging)
 ├── .well-known/assetlinks.json  # Android App Links: deja que la app abra /post/, /negocio/ y sus versiones -stg
+├── .well-known/security.txt     # RFC 9116: contacto de seguridad y enlace a /seguridad/. Vence el 2027-12-01: renovar el campo Expires antes
 ├── 404.html
 ├── robots.txt             # excluye /recuperar/, /post/, /negocio/ (y sus -stg) y apunta al sitemap
-├── sitemap.xml            # las 4 páginas indexables — añadir aquí cualquier página nueva
+├── sitemap.xml            # las 5 páginas indexables — añadir aquí cualquier página nueva
 └── assets/                # styles.css, recuperar.js, icono.png, logo.png, og.png (imagen al compartir)
 legal/                     # fuente de los textos legales, en Markdown (ver «Textos legales»)
 scripts/generar_legal.py   # genera site/privacidad/ y site/terminos/ desde legal/
