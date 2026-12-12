@@ -51,6 +51,9 @@ Si publicas fotos de tu negocio o publicaciones en las que aparecen personas, **
 
 - Las vacantes deben ser ofertas de empleo reales y vigentes.
 - **No se puede cobrar a nadie por postularse.**
+- Publicar vacantes y postularse a ellas es gratis.
+- **Hermeskopio no es un prestador del Servicio Público de Empleo ni una agencia de colocación.** La app muestra las vacantes que publican los negocios y le entrega al negocio el perfil de quien decide postularse. No selecciona, no recomienda ni preselecciona candidatos, y no interviene en la decisión de contratar, que es solo del negocio.
+- Publicar una vacante en Hermeskopio no reemplaza la obligación del empleador de reportarla al Servicio Público de Empleo (Ley 1636 de 2013, artículo 31).
 - **Las vacantes no pueden discriminar** a nadie por su raza, etnia, sexo, orientación sexual, religión, nacionalidad, ideología política, discapacidad u otra condición protegida. La discriminación es un delito en Colombia (Ley 1482 de 2011).
 - **Los datos de las personas que se postulan solo pueden usarse para el proceso de selección de esa vacante.** No puedes copiarlos a otras bases de datos, compartirlos con terceros ni usarlos para enviar publicidad. Si lo haces, respondes tú ante esas personas y ante la autoridad.
 
