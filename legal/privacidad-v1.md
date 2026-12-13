@@ -78,7 +78,7 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 - **Estadísticas de uso:** Google Analytics para Firebase recibe un identificador de la instalación de la app, el modelo y el sistema de tu teléfono, la ciudad aproximada según tu dirección IP y las pantallas que visitas. Sirve para saber cómo se usa la app y en qué ciudades. **No recoge el identificador de publicidad de tu teléfono ni el identificador del dispositivo, y no se usa para publicidad.**
 - **Reportes de fallos:** Firebase Crashlytics recibe, cuando la app falla, el detalle técnico del error, el estado del teléfono en ese momento y el identificador de la instalación.
 - **Verificación de que eres una persona:** al registrarte, iniciar sesión con contraseña o recuperar la contraseña, Cloudflare Turnstile recibe la dirección IP y datos técnicos del navegador interno de la app para comprobar que no eres un programa automatizado. A nosotros solo nos entrega un código de un solo uso.
-- **Correos:** cuando te enviamos un correo (confirmación de la cuenta, recuperación de la contraseña, inactividad de tu negocio o una decisión de moderación: el retiro de un contenido, el aviso o el bloqueo de un negocio, la suspensión de tu cuenta), el servicio Resend recibe tu correo y el contenido del mensaje.
+- **Correos:** cuando te enviamos un correo (confirmación de la cuenta, recuperación de la contraseña, inactividad de tu negocio, una decisión de moderación —el retiro de un contenido, el aviso o el bloqueo de un negocio, la suspensión de tu cuenta— o el aviso de un cambio en las condiciones del servicio, como que una función pase a ser parte del plan premium), el servicio Resend recibe tu correo y el contenido del mensaje. Del aviso de un cambio en las condiciones guardamos a qué correo te lo enviamos y cuándo, para poder demostrar que te avisamos a tiempo.
 
 ### 2.7 Lo que no hacemos con tus datos
 
@@ -151,6 +151,7 @@ Plazos de respuesta:
   - **Los reportes que envías:** hasta 2 años después de que los resolvemos.
   - **Un comentario, una vacante o un post retirados por moderación:** 2 años desde que se retiran, salvo que antes elimines tu cuenta o el negocio.
   - **Los registros de moderación** (retiros, avisos antes de un bloqueo y suspensiones): 2 años desde que se cierran. Una suspensión vigente se conserva mientras dure.
+  - **El registro del aviso de un cambio en las condiciones** (a qué correo y cuándo te lo enviamos): 2 años desde que el cambio empieza a regir, salvo que antes elimines tu cuenta.
   - **El registro de tus acciones para los límites diarios:** 2 días.
   - **El identificador de tu teléfono para las notificaciones:** se borra al cerrar sesión, o a los 270 días si la app deja de usarlo.
   - **Los pedidos de eliminación de la cuenta desde nuestra página web:** 30 días.
