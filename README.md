@@ -12,17 +12,51 @@ site/                      # lo único que se publica
 ├── index.html             # página principal
 ├── privacidad/            # política de privacidad (borrador)
 ├── terminos/              # términos y condiciones (borrador)
-├── eliminar-cuenta/       # instrucciones de borrado de cuenta (borrador)
+├── eliminar-cuenta/       # cómo eliminar la cuenta y formulario web (A.8); confirmar/ es la página del enlace del correo
+├── seguridad/             # política de reporte de vulnerabilidades (A.13.3): seguridad@hermeskopio.com, sin recompensas
 ├── recuperar/             # puente del link de recuperación de contraseña
 ├── post/, post-stg/       # destino de los enlaces "Compartir" de un post (prod / staging)
 ├── negocio/, negocio-stg/ # destino de los enlaces "Compartir" de un negocio (prod / staging)
 ├── .well-known/assetlinks.json  # Android App Links: deja que la app abra /post/, /negocio/ y sus versiones -stg
+├── .well-known/security.txt     # RFC 9116: contacto de seguridad y enlace a /seguridad/. Vence el 2027-12-01: renovar el campo Expires antes
 ├── 404.html
 ├── robots.txt             # excluye /recuperar/, /post/, /negocio/ (y sus -stg) y apunta al sitemap
-├── sitemap.xml            # las 4 páginas indexables — añadir aquí cualquier página nueva
+├── sitemap.xml            # las 5 páginas indexables — añadir aquí cualquier página nueva
 └── assets/                # styles.css, recuperar.js, icono.png, logo.png, og.png (imagen al compartir)
+legal/                     # fuente de los textos legales, en Markdown (ver «Textos legales»)
+scripts/generar_legal.py   # genera site/privacidad/ y site/terminos/ desde legal/
 .github/workflows/deploy.yml
 ```
+
+## Textos legales
+
+`legal/` es la fuente de la política de privacidad, los términos y el texto de
+la autorización que se acepta al registrarse en la app, uno por versión:
+`privacidad-v1.md`, `terminos-v1.md`, `autorizacion-v1.md`. Los escribe la
+tarea A.5 del plan de mitigación, en el repo de gobernanza.
+
+- **Una versión publicada no se edita.** Un cambio es un archivo nuevo
+  (`privacidad-v2.md`), y la app pide aceptar la nueva versión (A.7).
+- **El HTML se genera, no se escribe a mano:**
+
+  ```bash
+  python3 scripts/generar_legal.py                      # escribe site/privacidad/, site/terminos/ y sus /vN/
+  python3 scripts/generar_legal.py --vista-previa /tmp/legal   # para revisar un borrador
+  ```
+
+  La versión más alta queda en `/privacidad/` y cada versión en
+  `/privacidad/vN/`, que nunca cambia. El despliegue corre
+  `--comprobar` y falla si `site/` no coincide con `legal/`.
+- **Los espacios `[[...]]` frenan la publicación.** Mientras un texto tenga
+  alguno (el NIT, la dirección y la fecha de vigencia de la SAS, los plazos
+  de A.10, las condiciones del plan premium), el script no escribe en
+  `site/` y la landing sigue mostrando los borradores anteriores. Se llenan
+  en la tarea D.5, y ese día hay que releer cada texto contra lo que hace la
+  app: describen funciones de la fase A (eliminar la cuenta, los datos del
+  responsable del negocio, el aviso antes de un bloqueo) que tienen que
+  existir cuando se publiquen.
+- `autorizacion-v1.md` no se publica como página: lo muestra la app al
+  registrarse (A.7).
 
 `assets/icono.png` y `assets/logo.png` son copias de `assets/icons/app_icon.png`
 y `assets/images/splash_logo.png` del repo de la app.
@@ -55,10 +89,9 @@ documentación de GitHub Pages al configurarlo.
 
 ## Pendientes
 
-- **Páginas legales**: `privacidad/`, `terminos/` y `eliminar-cuenta/` son
-  borradores; hacerlos revisar por un abogado. El NIT que figura en
-  `privacidad/` (`0000000000`) es provisional: reemplazarlo por el NIT real
-  de Poliskopia S.A.S.
+- **Páginas legales**: `privacidad/` y `terminos/` siguen siendo los
+  borradores de octubre de 2026 hasta que se publique la versión 1 desde
+  `legal/` (ver «Textos legales»). `eliminar-cuenta/` se reescribe en A.8.
 - **Botones de descarga**: hoy dicen "Próximamente". Cuando la app esté
   publicada, convertir cada `<li class="store">` de `index.html` en un enlace
   a la tienda.
@@ -78,6 +111,27 @@ documentación de GitHub Pages al configurarlo.
   validar además la página principal en la "Prueba de resultados
   enriquecidos" de Google, porque los datos estructurados (JSON-LD) no se han
   pasado por ninguna herramienta de validación de Google.
+
+## Eliminar la cuenta (`/eliminar-cuenta/`)
+
+Explica cómo eliminar la cuenta desde la app y aloja el formulario para quien
+ya no puede entrar (A.8.6 del plan de mitigación; R61 en la app):
+
+1. `/eliminar-cuenta/` pide el correo y llama a la Edge Function
+   `request-account-deletion`, que responde siempre lo mismo, exista o no la
+   cuenta, y solo si existe envía un enlace de un solo uso que vence en una
+   hora.
+2. El enlace lleva a `/eliminar-cuenta/confirmar/?token=…` (`&env=stg` en
+   staging). La página revisa el enlace, muestra los negocios que se
+   borrarían y, tras un clic, llama a `confirm-account-deletion`, que ejecuta
+   la misma rutina que el botón de la app.
+
+Las dos páginas usan `assets/eliminar-cuenta.js` y siguen las mismas reglas
+de seguridad de `/recuperar/` (abajo): hosts de Supabase fijos en `ENVS`,
+nada de la URL o de la respuesta escrito como HTML, la eliminación solo tras
+un clic y nada dentro de un iframe ajeno. Su Content-Security-Policy agrega
+`connect-src` a los dos proyectos de Supabase, y nada más. `confirmar/` no
+se indexa (`robots.txt` y `noindex`).
 
 ## Página de recuperación (`/recuperar/`)
 

@@ -1,0 +1,7 @@
+# Política de reporte de vulnerabilidades de Hermeskopio (Poliskopia S.A.S.)
+# Vulnerability disclosure policy for Hermeskopio (Poliskopia S.A.S.)
+Contact: mailto:seguridad@hermeskopio.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: es, en
+Policy: https://hermeskopio.com/seguridad/
+Canonical: https://hermeskopio.com/.well-known/security.txt

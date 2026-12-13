@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://vvcbnrfudvdradakxdtr.supabase.co https://hqbbhsqyvvdgzfgfqfes.supabase.co; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Confirmar la eliminación de tu cuenta — Hermeskopio</title>
+    <meta name="description" content="Confirma la eliminación de tu cuenta de Hermeskopio." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#6366f1" />
+    <link rel="icon" type="image/png" href="/assets/icono.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="canonical" href="https://hermeskopio.com/eliminar-cuenta/confirmar/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Hermeskopio" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:url" content="https://hermeskopio.com/eliminar-cuenta/confirmar/" />
+    <meta property="og:title" content="Confirmar la eliminación de tu cuenta — Hermeskopio" />
+    <meta property="og:description" content="Confirma la eliminación de tu cuenta de Hermeskopio." />
+    <meta property="og:image" content="https://hermeskopio.com/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo de Hermeskopio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="/assets/eliminar-cuenta.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <img src="/assets/icono.png" alt="" width="36" height="36" />
+          Hermeskopio
+        </a>
+        <nav class="site-nav" aria-label="Principal">
+          <a href="/">Inicio</a>
+          <a href="/#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="doc">
+      <div class="wrap narrow">
+        <div class="panel">
+          <h1>Eliminar tu cuenta</h1>
+
+          <p id="estado-cargando">Revisando el enlace…</p>
+
+          <div id="estado-confirmar" hidden>
+            <p>
+              Se borrarán de inmediato tu perfil, tus comentarios, tus
+              postulaciones y tus fotos. Esto no se puede deshacer.
+            </p>
+            <div id="negocios" hidden>
+              <p><strong>También se eliminarán estos negocios, con sus fotos, publicaciones y vacantes:</strong></p>
+              <ul id="lista-negocios"></ul>
+              <p>
+                Si quieres que uno siga en Hermeskopio, no confirmes todavía:
+                transfiérelo antes a uno de sus delegados desde la app.
+              </p>
+            </div>
+            <button class="button button-peligro" id="confirmar" type="button">
+              Eliminar mi cuenta
+            </button>
+            <p class="error" id="confirmar-error" hidden></p>
+          </div>
+
+          <div id="estado-hecho" hidden>
+            <p>
+              Eliminamos tu cuenta. Te enviamos un correo de confirmación.
+            </p>
+          </div>
+
+          <div id="estado-error" hidden>
+            <p class="error">Este enlace no es válido, ya se usó o venció.</p>
+            <p>
+              Pide uno nuevo en
+              <a href="/eliminar-cuenta/">hermeskopio.com/eliminar-cuenta</a>.
+            </p>
+          </div>
+
+          <noscript>
+            <p class="error">Necesitas activar JavaScript para continuar.</p>
+          </noscript>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>© 2026 Hermeskopio</p>
+        <ul>
+          <li><a href="/privacidad/">Política de privacidad</a></li>
+          <li><a href="/terminos/">Términos y condiciones</a></li>
+          <li><a href="/eliminar-cuenta/">Eliminar mi cuenta</a></li>
+          <li><a href="/seguridad/">Reportar una vulnerabilidad</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

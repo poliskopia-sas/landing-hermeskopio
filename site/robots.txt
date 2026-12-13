@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /recuperar/
+Disallow: /eliminar-cuenta/confirmar/
 Disallow: /post/
 Disallow: /post-stg/
 Disallow: /negocio/

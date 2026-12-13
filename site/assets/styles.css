@@ -258,6 +258,44 @@ img {
   margin-bottom: 6px;
 }
 
+/* Legal pages generated from legal/*.md (scripts/generar_legal.py). */
+.doc h3 {
+  margin: 24px 0 6px;
+  font-size: 1.0625rem;
+}
+
+.doc hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 28px 0;
+}
+
+.doc code {
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+  font-size: 0.9375rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.doc th,
+.doc td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.doc th {
+  font-weight: 600;
+}
+
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -330,3 +368,46 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+/* /eliminar-cuenta/ and /eliminar-cuenta/confirmar/ (assets/eliminar-cuenta.js). */
+.form-eliminar {
+  text-align: left;
+  margin: 16px 0 24px;
+}
+
+.form-eliminar label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-eliminar input {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg, #fff);
+  color: inherit;
+}
+
+.button-peligro {
+  background: var(--error);
+}
+
+.button-peligro:hover,
+.button-peligro:focus-visible {
+  background: #b91c1c;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.panel ul {
+  text-align: left;
+}
+
