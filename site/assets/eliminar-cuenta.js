@@ -147,11 +147,11 @@
           mostrar('estado-error');
         } else if (r.status === 409) {
           error.textContent =
-            'Esta cuenta es de un administrador y no se puede eliminar por aquí. Escríbenos a poliskopia@gmail.com.';
+            'Esta cuenta es de un administrador y no se puede eliminar por aquí. Escríbenos a contacto@hermeskopio.com.';
           error.hidden = false;
         } else {
           error.textContent =
-            'No pudimos eliminar tu cuenta. Pide un enlace nuevo e intenta otra vez, o escríbenos a poliskopia@gmail.com.';
+            'No pudimos eliminar tu cuenta. Pide un enlace nuevo e intenta otra vez, o escríbenos a contacto@hermeskopio.com.';
           error.hidden = false;
         }
       })

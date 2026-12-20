@@ -13,14 +13,14 @@ vigente_desde: "[[FECHA DE VIGENCIA]]"
 
 Poliskopia S.A.S., con NIT [[NIT]], es la responsable de los datos personales que se tratan en la aplicación móvil Hermeskopio (en adelante, «la app»). Los usamos para prestarte el servicio: tu cuenta, tu perfil, las postulaciones a vacantes, los negocios que publiques y los avisos sobre ellos. No los vendemos, no te enviamos publicidad y no los usamos para perfilarte con fines comerciales.
 
-Puedes conocer, actualizar, rectificar y suprimir tus datos, y revocar tu autorización, escribiendo a **poliskopia@gmail.com** o desde la app. Esta política explica todo lo anterior en detalle, de acuerdo con la Ley 1581 de 2012 y el Decreto 1074 de 2015.
+Puedes conocer, actualizar, rectificar y suprimir tus datos, y revocar tu autorización, escribiendo a **contacto@hermeskopio.com** o desde la app. Esta política explica todo lo anterior en detalle, de acuerdo con la Ley 1581 de 2012 y el Decreto 1074 de 2015.
 
 ## 1. Quién es el responsable
 
 - **Razón social:** Poliskopia S.A.S.
 - **NIT:** [[NIT]]
 - **Dirección:** [[DIRECCIÓN]], Cartago, Valle del Cauca, Colombia
-- **Correo para consultas y reclamos:** poliskopia@gmail.com
+- **Correo para consultas y reclamos:** contacto@hermeskopio.com
 - **Teléfono:** [[TELÉFONO]]
 
 La persona encargada de atender las consultas y los reclamos sobre datos personales es el representante legal de Poliskopia S.A.S.
@@ -130,7 +130,7 @@ No estás obligado a responder preguntas sobre datos sensibles. La app no te los
 
 - **Desde la app:** puedes ver y corregir tu perfil en «Editar perfil», y eliminar tus comentarios, tus postulaciones y tus negocios.
 - **Eliminar tu cuenta:** desde la app, en tu perfil, en «Zona de peligro» → «Eliminar mi cuenta». Si ya no tienes la app, desde [hermeskopio.com/eliminar-cuenta](https://hermeskopio.com/eliminar-cuenta/).
-- **Por correo:** escribe a **poliskopia@gmail.com** desde el correo de tu cuenta, diciendo qué quieres (consultar, corregir, suprimir, revocar la autorización u otra cosa). Si escribes desde otro correo, te pediremos confirmar que eres el titular.
+- **Por correo:** escribe a **contacto@hermeskopio.com** desde el correo de tu cuenta, diciendo qué quieres (consultar, corregir, suprimir, revocar la autorización u otra cosa). Si escribes desde otro correo, te pediremos confirmar que eres el titular.
 
 Plazos de respuesta:
 
