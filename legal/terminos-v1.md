@@ -112,9 +112,7 @@ Si no estás de acuerdo con un retiro, un aviso, un bloqueo o una suspensión, r
 
 ## 9. Planes de pago
 
-Algunas funciones, como tener más de un delegado, son exclusivas del plan premium. Antes de contratarlo te informaremos su precio y sus condiciones.
-
-Por ahora publicar posts es gratis. Si más adelante pasa a ser parte del plan premium, te avisaremos dentro de la app y por correo con al menos 30 días de anticipación. Los posts que ya estén publicados se mantienen hasta su vencimiento. [[D.16: condiciones del plan premium, forma de pago, renovación, cancelación y derecho de retracto]]
+Por ahora todas las funciones de la app son gratis, incluidas publicar posts y tener más de un delegado. Si más adelante alguna pasa a ser parte de un plan premium, te avisaremos dentro de la app y por correo con al menos 30 días de anticipación. Los posts que ya estén publicados se mantienen hasta su vencimiento, y los delegados que ya tengas siguen en tu negocio. Antes de contratar el plan premium te informaremos su precio y sus condiciones. [[D.16: condiciones del plan premium, forma de pago, renovación, cancelación y derecho de retracto]]
 
 ## 10. Responsabilidad
 
