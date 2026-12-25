@@ -2,7 +2,7 @@
 """Genera las páginas legales de site/ a partir de legal/*.md.
 
 legal/<documento>-v<N>.md es la fuente. Por cada documento publicado
-(privacidad y términos) escribe:
+(privacidad, términos y autorización) escribe:
 
   site/<documento>/v<N>/index.html   una página por versión, que nunca cambia
   site/<documento>/index.html        la versión más alta, que es la vigente
@@ -34,7 +34,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 LEGAL = RAIZ / "legal"
 SITE = RAIZ / "site"
-PUBLICADOS = ("privacidad", "terminos")
+PUBLICADOS = ("privacidad", "terminos", "autorizacion")
 PENDIENTE = re.compile(r"\[\[[^\]]*\]\]")
 
 
