@@ -21,6 +21,6 @@ Entiendo que:
 - Mi nombre de usuario se muestra junto a mis comentarios.
 - Mis datos se guardan con proveedores en Estados Unidos y en otros países, que los tratan por cuenta de Poliskopia S.A.S.
 - No me enviarán publicidad.
-- Puedo conocer, corregir y suprimir mis datos, y revocar esta autorización, desde la app o escribiendo a poliskopia@gmail.com.
+- Puedo conocer, corregir y suprimir mis datos, y revocar esta autorización, desde la app o escribiendo a contacto@hermeskopio.com.
 
 Declaro que soy mayor de 18 años.

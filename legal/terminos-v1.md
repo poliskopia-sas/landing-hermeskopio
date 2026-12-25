@@ -81,7 +81,7 @@ Cualquier usuario con una cuenta de más de un mes puede reportar un negocio, un
 
 ### Pedir que retiremos un contenido
 
-Aunque no tengas una cuenta, puedes pedirnos que retiremos algo publicado en la app que te afecta: una foto o un dato tuyo publicado sin tu autorización, un comentario que te difama, o una foto o un texto que infringe tus derechos de autor o de marca. Escribe a poliskopia@gmail.com con:
+Aunque no tengas una cuenta, puedes pedirnos que retiremos algo publicado en la app que te afecta: una foto o un dato tuyo publicado sin tu autorización, un comentario que te difama, o una foto o un texto que infringe tus derechos de autor o de marca. Escribe a contacto@hermeskopio.com con:
 
 - tu nombre y cómo contactarte;
 - qué contenido es y en qué negocio está (si puedes, una captura de pantalla);
@@ -108,13 +108,11 @@ Cada vez te avisamos por correo y en la app, con el motivo.
 
 ### Pedir una revisión
 
-Si no estás de acuerdo con un retiro, un aviso, un bloqueo o una suspensión, responde al correo con el que te avisamos, o escribe a poliskopia@gmail.com, explicando por qué. Revisaremos el caso y te responderemos en un máximo de 15 días hábiles.
+Si no estás de acuerdo con un retiro, un aviso, un bloqueo o una suspensión, responde al correo con el que te avisamos, o escribe a contacto@hermeskopio.com, explicando por qué. Revisaremos el caso y te responderemos en un máximo de 15 días hábiles.
 
 ## 9. Planes de pago
 
-Algunas funciones, como tener más de un delegado, son exclusivas del plan premium. Antes de contratarlo te informaremos su precio y sus condiciones.
-
-Por ahora publicar posts es gratis. Si más adelante pasa a ser parte del plan premium, te avisaremos dentro de la app y por correo con al menos 30 días de anticipación. Los posts que ya estén publicados se mantienen hasta su vencimiento. [[D.16: condiciones del plan premium, forma de pago, renovación, cancelación y derecho de retracto]]
+Por ahora todas las funciones de la app son gratis, incluidas publicar posts y tener más de un delegado. Si más adelante alguna pasa a ser parte de un plan premium, te avisaremos dentro de la app y por correo con al menos 30 días de anticipación. Los posts que ya estén publicados se mantienen hasta su vencimiento, y los delegados que ya tengas siguen en tu negocio. Antes de contratar el plan premium te informaremos su precio y sus condiciones. [[D.16: condiciones del plan premium, forma de pago, renovación, cancelación y derecho de retracto]]
 
 ## 10. Responsabilidad
 
@@ -130,4 +128,4 @@ Cuando cambiemos estos términos te lo mostraremos en la app y te pediremos acep
 
 ## 12. Ley aplicable y contacto
 
-Estos términos se rigen por las leyes de Colombia. Para cualquier pregunta, queja o reclamo, escríbenos a poliskopia@gmail.com. Como consumidor también puedes acudir a la Superintendencia de Industria y Comercio.
+Estos términos se rigen por las leyes de Colombia. Para cualquier pregunta, queja o reclamo, escríbenos a contacto@hermeskopio.com. Como consumidor también puedes acudir a la Superintendencia de Industria y Comercio.
