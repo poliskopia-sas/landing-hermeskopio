@@ -9,7 +9,7 @@ vigente_desde: "[[FECHA DE VIGENCIA]]"
 
 **Versión 1** · Vigente desde el [[FECHA DE VIGENCIA]]
 
-Este es el texto que acompaña la casilla de aceptación al crear una cuenta en la app, con el correo o con Google. La app lo muestra completo y la casilla empieza sin marcar.
+Este es el texto que acompaña la casilla de aceptación al crear una cuenta en la app, con el correo o con Google. La casilla enlaza esta página y empieza sin marcar.
 
 ---
 
