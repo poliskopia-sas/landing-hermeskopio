@@ -11,7 +11,7 @@ vigente_desde: "[[FECHA DE VIGENCIA]]"
 
 ## Aviso de privacidad
 
-Poliskopia S.A.S., con NIT [[NIT]], es la responsable de los datos personales que se tratan en la aplicación móvil Hermeskopio (en adelante, «la app»). Los usamos para prestarte el servicio: tu cuenta, tu perfil, las postulaciones a vacantes, los negocios que publiques y los avisos sobre ellos. No los vendemos, no te enviamos publicidad y no los usamos para perfilarte con fines comerciales.
+Poliskopia S.A.S., con NIT [[NIT]], es la responsable de los datos personales que se tratan en la aplicación móvil Hermeskopio (en adelante, «la app»). Los usamos para prestarte el servicio: tu cuenta, tu perfil, los negocios que publiques y los avisos sobre ellos. No los vendemos, no te enviamos publicidad y no los usamos para perfilarte con fines comerciales.
 
 Puedes conocer, actualizar, rectificar y suprimir tus datos, y revocar tu autorización, escribiendo a **contacto@hermeskopio.com** o desde la app. Esta política explica todo lo anterior en detalle, de acuerdo con la Ley 1581 de 2012 y el Decreto 1074 de 2015.
 
@@ -36,18 +36,14 @@ La persona encargada de atender las consultas y los reclamos sobre datos persona
 ### 2.2 Tu perfil
 
 - **Nombre de usuario.** Es el nombre que se muestra junto a tus comentarios. Al crear la cuenta te asignamos uno a partir de tu correo: la parte antes de la @ (por ejemplo, `juan` para juan@gmail.com). Puedes cambiarlo cuando quieras.
-- **Datos de tu hoja de vida:** nombre completo, número de cédula, teléfono de WhatsApp, teléfono para llamadas, correo de contacto, fecha de nacimiento, género, nivel de escolaridad, estudios, experiencia laboral y foto de perfil. Los usas para postularte a vacantes. La app te pide completarlos antes de postularte, pero no para usar el resto del servicio.
-  - **La cédula** sirve para que el negocio pueda identificarte con certeza como la persona que se postuló.
-  - **La fecha de nacimiento** sirve para que el negocio vea tu edad y para verificar que eres mayor de 18 años.
-  - **El correo de contacto** es distinto del correo con el que inicias sesión: es el que ven los negocios a los que te postulas. Puede ser el mismo si así lo decides.
+- **Nombre completo y foto de perfil.** Sirven para que el dueño de un negocio te reconozca cuando te invita a ser su delegado. La foto es opcional, y puedes usar la app sin llenar ninguno de los dos.
 
 ### 2.3 Tu actividad en la app
 
-- Las vacantes a las que te postulas y la fecha de cada postulación.
 - Los negocios que guardas.
 - Tus comentarios y calificaciones de negocios.
-- Los reportes que envías sobre un negocio, una vacante, un comentario o un post, y los problemas o necesidades que nos reportas.
-- Las decisiones de moderación sobre tu cuenta o tu contenido, con su motivo y su fecha: el retiro de un comentario, una vacante o un post, el aviso o el bloqueo de un negocio que administras y la suspensión de tu cuenta.
+- Los reportes que envías sobre un negocio, un comentario o un post, y los problemas o necesidades que nos reportas.
+- Las decisiones de moderación sobre tu cuenta o tu contenido, con su motivo y su fecha: el retiro de un comentario o un post, el aviso o el bloqueo de un negocio que administras y la suspensión de tu cuenta.
 - Si tienes un plan premium, sus fechas de inicio y de vencimiento.
 - Tu papel en cada negocio: dueño o delegado.
 - El registro de algunas acciones, como buscar, comentar o reportar, con su fecha. Sirve para aplicar los límites diarios que frenan el uso automatizado.
@@ -68,7 +64,7 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 
 ### 2.5 Tu ubicación
 
-- **La ubicación de tu teléfono** (con tu permiso) o el punto que elijas en el mapa se usan solo para buscar negocios, vacantes y publicaciones cercanas en ese momento. **No la guardamos.**
+- **La ubicación de tu teléfono** (con tu permiso) o el punto que elijas en el mapa se usan solo para buscar negocios y publicaciones cercanos en ese momento. **No la guardamos.**
 - **Al ver el mapa,** el servicio de mapas Mapbox recibe la zona que estás viendo y la dirección IP de tu teléfono, para dibujar el mapa.
 - **Al elegir la ubicación de un negocio,** el servicio Nominatim de OpenStreetMap recibe el punto elegido y la dirección IP de tu teléfono, para convertirlo en una dirección.
 
@@ -82,16 +78,15 @@ También guardamos, por cada negocio, la fecha del último acceso de sus adminis
 
 ### 2.7 Lo que no hacemos con tus datos
 
-- **No te enviamos mensajes comerciales ni publicidad.** Los correos y notificaciones que recibes son solo sobre tu cuenta y la actividad de tus negocios y postulaciones. Si algún día quisiéramos enviarte otro tipo de mensajes, te pediríamos una autorización aparte, que podrías negar sin perder el servicio.
+- **No te enviamos mensajes comerciales ni publicidad.** Los correos y notificaciones que recibes son solo sobre tu cuenta y la actividad de tus negocios. Si algún día quisiéramos enviarte otro tipo de mensajes, te pediríamos una autorización aparte, que podrías negar sin perder el servicio.
 - **No vendemos tus datos** ni los cedemos a terceros para sus propios fines.
 - **No usamos las fotos para reconocimiento facial** ni para obtener datos biométricos.
 - **No usamos el identificador de publicidad** de tu teléfono.
 
 ## 3. Quién puede ver tus datos
 
-- **Cualquier usuario con una cuenta:** la información de los negocios, sus vacantes y sus publicaciones; tu nombre de usuario en los comentarios que escribas en un negocio que tenga los comentarios activos.
-- **El dueño y los delegados de un negocio al que te postulas:** tu perfil completo, es decir, nombre, cédula, edad, género, teléfonos, correo de contacto, foto, escolaridad, estudios y experiencia laboral. Lo ven mientras la postulación exista y el negocio no esté bloqueado. **Solo pueden usar esos datos para el proceso de selección de esa vacante.**
-- **El dueño de un negocio del que eres delegado:** tu nombre, tu foto y el correo con el que inicias sesión.
+- **Cualquier usuario con una cuenta:** la información de los negocios y sus publicaciones; tu nombre de usuario en los comentarios que escribas en un negocio que tenga los comentarios activos.
+- **El dueño de un negocio que te invita a ser delegado, o del que ya lo eres:** tu nombre, tu foto y el correo con el que inicias sesión.
 - **Un consumidor con un reclamo o una autoridad:** los datos del responsable de un negocio, como se explica en la sección 2.4.
 - **El dueño de un negocio en el que comentas:** tu comentario y tu nombre de usuario, aunque el negocio tenga los comentarios ocultos.
 - **Los administradores de Hermeskopio:** los reportes, los problemas y necesidades reportados, el contenido reportado (también el retirado) y la información necesaria para moderar un negocio o una cuenta, incluido el correo del dueño y el correo con el que inicia sesión una cuenta.
@@ -124,11 +119,11 @@ Como titular de los datos tienes derecho a:
 5. Revocar la autorización y pedir la supresión de tus datos, salvo cuando una ley o un contrato nos obliguen a conservarlos.
 6. Acceder gratis a tus datos.
 
-No estás obligado a responder preguntas sobre datos sensibles. La app no te los pide: no incluyas datos de salud, religión, orientación política o sexual ni similares en las descripciones o en tu experiencia laboral.
+No estás obligado a responder preguntas sobre datos sensibles. La app no te los pide: no incluyas datos de salud, religión, orientación política o sexual ni similares en las descripciones ni en los comentarios.
 
 ## 6. Cómo ejercer tus derechos
 
-- **Desde la app:** puedes ver y corregir tu perfil en «Editar perfil», y eliminar tus comentarios, tus postulaciones y tus negocios.
+- **Desde la app:** puedes ver y corregir tu perfil en «Editar perfil», y eliminar tus comentarios y tus negocios.
 - **Eliminar tu cuenta:** desde la app, en tu perfil, en «Zona de peligro» → «Eliminar mi cuenta». Si ya no tienes la app, desde [hermeskopio.com/eliminar-cuenta](https://hermeskopio.com/eliminar-cuenta/).
 - **Por correo:** escribe a **contacto@hermeskopio.com** desde el correo de tu cuenta, diciendo qué quieres (consultar, corregir, suprimir, revocar la autorización u otra cosa). Si escribes desde otro correo, te pediremos confirmar que eres el titular.
 
@@ -140,16 +135,16 @@ Plazos de respuesta:
 ## 7. Cuánto tiempo conservamos tus datos
 
 - **Mientras tu cuenta exista,** conservamos los datos necesarios para prestarte el servicio.
-- **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios (con los datos de su responsable), tus publicaciones, tus postulaciones, tus comentarios y tus fotos.
+- **Al eliminar tu cuenta,** borramos de inmediato tu perfil, tus negocios (con los datos de su responsable), tus publicaciones, tus comentarios y tus fotos.
 - **Los datos del responsable de un negocio** se borran al eliminar el negocio o al transferirlo a otro dueño.
 - **Copias de seguridad:** hacemos copias cifradas de la base de datos, que guardamos en Cloudflare y que solo podemos abrir nosotros. Lo que borras sigue en ellas hasta que vencen: las diarias duran 5 días y la mensual, un mes. Pasado ese tiempo, tus datos ya no existen en ninguna parte bajo nuestro control.
 - **Registro de la eliminación:** para poder demostrar que atendimos tu solicitud, guardamos la fecha de la eliminación y una huella cifrada de tu correo, que no permite leerlo. Lo conservamos 3 años, el tiempo que tiene la Superintendencia de Industria y Comercio para revisar cómo atendimos tu solicitud, y después lo borramos.
 - **Órdenes de autoridad:** si una autoridad nos ordena conservar o entregar tus datos, los conservamos el tiempo que dure el proceso, aunque hayas eliminado la cuenta.
 - **Plazos por tipo de dato:**
-  - **Tu perfil, tus negocios, tus postulaciones, tus comentarios, tus negocios guardados y los problemas o necesidades que nos reportas:** mientras tu cuenta exista. No los borramos por inactividad: tú decides cuándo eliminarlos, o eliminar la cuenta. Un negocio sin actividad durante seis meses deja de mostrarse, pero no se borra.
+  - **Tu perfil, tus negocios, tus comentarios, tus negocios guardados y los problemas o necesidades que nos reportas:** mientras tu cuenta exista. No los borramos por inactividad: tú decides cuándo eliminarlos, o eliminar la cuenta. Un negocio sin actividad durante seis meses deja de mostrarse, pero no se borra.
   - **Los datos del responsable de un negocio:** mientras el negocio exista y no cambie de dueño. Después, solo quedan en las copias de seguridad hasta que vencen.
   - **Los reportes que envías:** hasta 2 años después de que los resolvemos.
-  - **Un comentario, una vacante o un post retirados por moderación:** 2 años desde que se retiran, salvo que antes elimines tu cuenta o el negocio.
+  - **Un comentario o un post retirados por moderación:** 2 años desde que se retiran, salvo que antes elimines tu cuenta o el negocio.
   - **Los registros de moderación** (retiros, avisos antes de un bloqueo y suspensiones): 2 años desde que se cierran. Una suspensión vigente se conserva mientras dure.
   - **El registro del aviso de un cambio en las condiciones** (a qué correo y cuándo te lo enviamos): 2 años desde que el cambio empieza a regir, salvo que antes elimines tu cuenta.
   - **El registro de tus acciones para los límites diarios:** 2 días.
@@ -172,7 +167,7 @@ Ningún sistema es completamente seguro. Si ocurre un incidente que afecte tus d
 
 ## 9. Menores de edad
 
-Hermeskopio es solo para mayores de 18 años. La app no acepta una fecha de nacimiento de un menor. Si sabemos que una cuenta es de un menor de edad, la eliminamos junto con sus datos.
+Hermeskopio es solo para mayores de 18 años. Al crear la cuenta declaras que lo eres. Si sabemos que una cuenta es de un menor de edad, la eliminamos junto con sus datos.
 
 ## 10. Cambios a esta política
 
