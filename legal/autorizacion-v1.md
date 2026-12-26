@@ -13,12 +13,12 @@ Este es el texto que acompaña la casilla de aceptación al crear una cuenta en 
 
 ---
 
-Autorizo a **Poliskopia S.A.S.** (NIT [[NIT]]), responsable de Hermeskopio, a tratar mis datos personales para crear y mantener mi cuenta, mostrar mis negocios y mis comentarios, gestionar mis postulaciones a vacantes y enviarme avisos sobre mi cuenta, como lo explica la [Política de tratamiento de datos personales](https://hermeskopio.com/privacidad/).
+Autorizo a **Poliskopia S.A.S.** (NIT [[NIT]]), responsable de Hermeskopio, a tratar mis datos personales para crear y mantener mi cuenta, mostrar mis negocios y mis comentarios, y enviarme avisos sobre mi cuenta, como lo explica la [Política de tratamiento de datos personales](https://hermeskopio.com/privacidad/).
 
 Entiendo que:
 
-- **Si me postulo a una vacante, el dueño y los delegados de ese negocio verán mi perfil completo**, incluidos mi nombre, cédula, edad, género, teléfonos, correo de contacto, foto, estudios y experiencia, y solo pueden usarlo para esa vacante.
 - Mi nombre de usuario se muestra junto a mis comentarios.
+- El dueño de un negocio que me invite a ser su delegado verá mi nombre, mi foto y el correo de mi cuenta.
 - Mis datos se guardan con proveedores en Estados Unidos y en otros países, que los tratan por cuenta de Poliskopia S.A.S.
 - No me enviarán publicidad.
 - Puedo conocer, corregir y suprimir mis datos, y revocar esta autorización, desde la app o escribiendo a contacto@hermeskopio.com.
