@@ -60,6 +60,8 @@ Si creas un perfil de negocio, publicas su nombre, descripción, dirección, ciu
 - **Se los entregamos** a un consumidor que tenga un reclamo contra el negocio y nos lo pida, o a una autoridad que nos los solicite. Antes verificamos la solicitud, entregamos solo esos datos y te avisamos al correo de tu cuenta, salvo que una autoridad nos pida no hacerlo.
 - **Si transfieres el negocio,** tus datos de responsable se borran y el nuevo dueño registra los suyos. Mientras no lo haga, el negocio no se muestra en la app.
 
+**Quién te recomendó Hermeskopio.** En el formulario del negocio puedes decir, si quieres, quién te recomendó la app. Lo usamos solo para pagarle a esa persona por haberte invitado. Ella recibe cuántos negocios la escogieron, no tus datos ni cuál es tu negocio.
+
 También guardamos, por cada negocio, la fecha del último acceso de sus administradores. Un negocio sin actividad durante seis meses deja de mostrarse en las búsquedas hasta que alguno de ellos vuelva a abrir la app.
 
 ### 2.5 Tu ubicación
